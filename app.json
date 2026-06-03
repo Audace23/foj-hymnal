@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "FoJ Hymnal",
+    "slug": "foj-hymnal",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.jpg",
+    "userInterfaceStyle": "dark",
+    "updates": {
+      "enabled": false
+    },
+    "platforms": ["ios", "android", "web"],
+    "web": {
+      "favicon": "./assets/icon.jpg",
+      "bundler": "metro"
+    },
+    "splash": {
+      "image": "./assets/background.jpg",
+      "resizeMode": "cover",
+      "backgroundColor": "#08111F"
+    },
+    "android": {
+      "package": "com.nisr.fojhymnal",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.jpg",
+        "backgroundColor": "#08111F"
+      }
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "551684f5-e75e-4e29-b270-7015d248aa24"
+      }
+    }
+  }
+}
