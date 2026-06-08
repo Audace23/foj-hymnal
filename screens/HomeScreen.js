@@ -71,7 +71,7 @@ export default function HomeScreen({ navigation, route }) {
   const [currentSectionText, setCurrentSectionText] = useState("");
   const [submittingSong, setSubmittingSong] = useState(false);
 
-  const sectionTypes = ["Verse 1", "Chorus", "Verse 2", "Verse 3", "Bridge", "Ending"];
+  const sectionTypes = ["Verse 1", "Chorus", "Verse 2", "Verse 3", "Verse 4", "Bridge", "Ending"];
 
   useEffect(() => {
     if (route.params?.editSong) {

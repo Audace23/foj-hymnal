@@ -41,7 +41,14 @@ export default function LyricsScreen({ navigation, route }) {
           
           {/* Header Bar with Back Button */}
           <View style={styles.headerBar}>
+            <TouchableOpacity 
+              style={styles.backButton} 
+              onPress={() => navigation.goBack()}
+            >
+              <Text style={styles.backButtonText}>←</Text>
+            </TouchableOpacity>
             <Text style={styles.songTitle} numberOfLines={1}>{song.title}</Text>
+            <View style={styles.headerSpacer} />
           </View>
 
           <ScrollView 
@@ -86,9 +93,9 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "space-between",
-    paddingHorizontal: 15,
-    paddingTop: Platform.OS === "android" ? (StatusBar.currentHeight || 0) + 10 : 
-           Platform.OS === "web" ? 20 : 10,
+    paddingHorizontal: 18,
+    paddingTop: Platform.OS === "android" ? (StatusBar.currentHeight || 0) + 15 : 
+           Platform.OS === "web" ? 20 : 15,
     paddingBottom: 20,
     backgroundColor: "rgba(16, 37, 66, 0.9)",
     borderBottomLeftRadius: 24,
@@ -104,12 +111,15 @@ const styles = StyleSheet.create({
   },
   backButtonText: {
     color: "#F4D35E",
-    fontSize: 20,
+    fontSize: 24,
     fontWeight: "800",
+  },
+  headerSpacer: {
+    width: 40, // Balances the back button for title centering
   },
   songTitle: {
     color: "#F4D35E",
-    fontSize: 20,
+    fontSize: 22,
     fontWeight: "900",
     textAlign: "center",
     textTransform: "uppercase",
@@ -160,21 +170,5 @@ const styles = StyleSheet.create({
     color: "#F4D35E", 
     fontSize: 18,
     fontWeight: "700",
-  },
-  headerBar: {
-    paddingHorizontal: 18,
-    paddingTop: Platform.OS === "android" ? (StatusBar.currentHeight || 0) + 15 : 15,
-    paddingBottom: 20,
-    backgroundColor: "rgba(16, 37, 66, 0.9)",
-    borderBottomLeftRadius: 24,
-    borderBottomRightRadius: 24,
-    alignItems: "center",
-  },
-  songTitle: {
-    color: "#F4D35E",
-    fontSize: 22, // Adjusted size for a clean center look
-    fontWeight: "900",
-    textAlign: "center",
-    textTransform: "uppercase",
   },
 });

@@ -12,7 +12,13 @@
     "platforms": ["ios", "android", "web"],
     "web": {
       "favicon": "./assets/icon.jpg",
-      "bundler": "metro"
+      "bundler": "metro",
+      "template": "web/index.html",
+      "name": "FoJ Hymnal",
+      "shortName": "FoJ Hymnal",
+      "themeColor": "#08111F",
+      "backgroundColor": "#08111F",
+      "display": "standalone"
     },
     "splash": {
       "image": "./assets/background.jpg",
@@ -26,6 +32,10 @@
         "foregroundImage": "./assets/icon.jpg",
         "backgroundColor": "#08111F"
       }
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.nisr.fojhymnal"
     },
     "assetBundlePatterns": [
       "**/*"
